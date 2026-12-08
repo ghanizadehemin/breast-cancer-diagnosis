@@ -47,7 +47,7 @@ cd breast-cancer-diagnosis
 pip install -r requirements.txt
 ```
 
-Place the dataset file as `data.csv` next to the notebook, then open `cancer_diagnosis.ipynb` in Jupyter and run all cells from top to bottom.
+Open `cancer diagnosis.ipynb` in Jupyter (the dataset file `data.csv` is already in the repository) and run all cells from top to bottom.
 
 ## Disclaimer
 
